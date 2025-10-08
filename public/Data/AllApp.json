@@ -1,0 +1,470 @@
+[
+  {
+    "image": "https://sm.pcmag.com/t/pcmag_me/review/m/microsoft-/microsoft-powerpoint_kfqj.1920.jpg",
+    "title": "Microsoft PowerPoint",
+    "companyName": "Microsoft",
+    "id": 9,
+    "description": "Presentation software to create slideshows, add media, charts, and deliver visual presentations.",
+    "size": 350,
+    "reviews": 320000,
+    "ratingAvg": 4.6,
+    "downloads": "800M",
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 60000 },
+      { "name": "4 star", "count": 150000 },
+      { "name": "5 star", "count": 550000 }
+    ]
+  },
+  {
+    "image": "https://tse4.mm.bing.net/th/id/OIP.Hi6tPhuqSoaTVhnHveTdvwHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "Visual Studio Code",
+    "companyName": "Microsoft",
+    "id": 10,
+    "description": "A lightweight but powerful source code editor with debugging, Git control, syntax highlighting, and extensions.",
+    "size": 200,
+    "reviews": 450000,
+    "ratingAvg": 4.8,
+    "downloads": "250M",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 120000 },
+      { "name": "5 star", "count": 265000 }
+    ]
+  },
+  {
+    "image": "https://4.bp.blogspot.com/-sPyhlX1x7Hs/WnsF-rN8raI/AAAAAAAABts/8SQUD4Uw_q83H1Xqf7mbgn-RmElUBeaEQCLcBGAs/s1600/Adobe_Illustrator_CC_2018.png",
+    "title": "Adobe Illustrator",
+    "companyName": "Adobe",
+    "id": 11,
+    "description": "Vector graphics editor used for creating logos, illustrations, icons, and scalable artworks.",
+    "size": 1800,
+    "reviews": 220000,
+    "ratingAvg": 4.5,
+    "downloads": "150M",
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 12000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 60000 },
+      { "name": "5 star", "count": 120000 }
+    ]
+  },
+  {
+    "image": "https://tse3.mm.bing.net/th/id/OIP.3hYQkJUY02kmcABslsHvMwHaE8?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "Spotify (Desktop)",
+    "companyName": "Spotify Ltd.",
+    "id": 12,
+    "description": "Music streaming application for PCs: playlists, podcasts, offline listening, and social sharing.",
+    "size": 150,
+    "reviews": 300000,
+    "ratingAvg": 4.7,
+    "downloads": "200M",
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 9000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 70000 },
+      { "name": "5 star", "count": 194000 }
+    ]
+  },
+  {
+    "image": "https://static.vecteezy.com/system/resources/previews/047/750/202/original/slack-icon-transparent-background-free-png.png",
+    "title": "Slack (Desktop)",
+    "companyName": "Slack Technologies",
+    "id": 13,
+    "description": "Team communication tool: channels, file sharing, voice & video calls for remote work.",
+    "size": 200,
+    "reviews": 180000,
+    "ratingAvg": 4.4,
+    "downloads": "100M",
+    "ratings": [
+      { "name": "1 star", "count": 7000 },
+      { "name": "2 star", "count": 11000 },
+      { "name": "3 star", "count": 25000 },
+      { "name": "4 star", "count": 55000 },
+      { "name": "5 star", "count": 88000 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1547658719-da2b51169166?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=640",
+    "title": "Dropbox",
+    "companyName": "Dropbox, Inc.",
+    "id": 14,
+    "description": "Cloud storage service to sync files, share folders, and backup important documents across devices.",
+    "size": 120,
+    "reviews": 150000,
+    "ratingAvg": 4.6,
+    "downloads": "200M",
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 9000 },
+      { "name": "3 star", "count": 23000 },
+      { "name": "4 star", "count": 55000 },
+      { "name": "5 star", "count": 108000 }
+    ]
+  },
+  {
+    "image": "https://tse4.mm.bing.net/th/id/OIP.kGb8OBQrmhVLTXj_qHkzkgHaD4?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "Zoom (Desktop)",
+    "companyName": "Zoom Video Communications",
+    "id": 15,
+    "description": "Video conferencing software for online meetings, webinars, screen sharing and collaboration.",
+    "size": 180,
+    "reviews": 275000,
+    "ratingAvg": 4.5,
+    "downloads": "150M",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 70000 },
+      { "name": "5 star", "count": 130000 }
+    ]
+  },
+  {
+    "image": "https://th.bing.com/th/id/OIP.RojyfcQ5HnyMRQ9M7kTTmgHaEK?o=7&cb=12rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "Google Chrome (Desktop)",
+    "companyName": "Google LLC",
+    "id": 16,
+    "description": "Fast internet browser: tabs, incognito mode, sync across devices, extensions.",
+    "size": 150,
+    "reviews": 500000,
+    "ratingAvg": 4.7,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 35000 },
+      { "name": "3 star", "count": 80000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 665000 }
+    ]
+  },
+  {
+    "image": "https://cdn.computerhoy.com/sites/navi.axelspringer.es/public/media/image/2019/07/mozilla-firefox-68.jpg",
+    "title": "Mozilla Firefox",
+    "companyName": "Mozilla",
+    "id": 17,
+    "description": "Open source web browser with privacy features, tracking protection, and fast performance.",
+    "size": 160,
+    "reviews": 290000,
+    "ratingAvg": 4.4,
+    "downloads": "400M",
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 13000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 80000 },
+      { "name": "5 star", "count": 167000 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=640",
+    "title": "Sublime Text",
+    "companyName": "Sublime HQ",
+    "id": 18,
+    "description": "Advanced text editor used by developers, supports plugins, syntax highlighting and multiple cursors.",
+    "size": 85,
+    "reviews": 100000,
+    "ratingAvg": 4.6,
+    "downloads": "100M",
+    "ratings": [
+      { "name": "1 star", "count": 3000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 40000 },
+      { "name": "5 star", "count": 42000 }
+    ]
+  },
+  {
+    "image": "https://tse3.mm.bing.net/th/id/OIP.XU6VzZhw-JgyPGAjhyQN1QHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "Microsoft Word",
+    "companyName": "Microsoft",
+    "id": 1,
+    "description": "Word processing application for creating documents, reports, and resumes with rich formatting options.",
+    "size": 400,
+    "reviews": 500000,
+    "ratingAvg": 4.7,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 150000 },
+      { "name": "5 star", "count": 785000 }
+    ]
+  },
+  {
+    "image": "https://tse4.mm.bing.net/th/id/OIP.AwMHgMDTwEA0toNREr3NfwHaDt?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "Google Chrome",
+    "companyName": "Google LLC",
+    "id": 2,
+    "description": "Fast and secure web browser for browsing, searching, and accessing web applications efficiently.",
+    "size": 200,
+    "reviews": 1000000,
+    "ratingAvg": 4.8,
+    "downloads": "3B",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 70000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 2730000 }
+    ]
+  },
+  {
+    "image": "https://tse3.mm.bing.net/th/id/OIP.oMIyax81DdqUednmAQdy6QHaHa?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "Adobe Photoshop",
+    "companyName": "Adobe",
+    "id": 3,
+    "description": "Professional photo editing software used for image manipulation, graphic design, and creative projects.",
+    "size": 2000,
+    "reviews": 400000,
+    "ratingAvg": 4.6,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 120000 },
+      { "name": "5 star", "count": 295000 }
+    ]
+  },
+  {
+    "image": "https://tse3.mm.bing.net/th/id/OIP.hr6YNf38WBJ0qSAP7aIaPgHaEK?cb=12&w=2048&h=1152&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "Microsoft Excel",
+    "companyName": "Microsoft",
+    "id": 4,
+    "description": "Spreadsheet software for data organization, calculations, charts, and business analytics.",
+    "size": 350,
+    "reviews": 450000,
+    "ratingAvg": 4.7,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 120000 },
+      { "name": "5 star", "count": 285000 }
+    ]
+  },
+  {
+    "image": "https://tse2.mm.bing.net/th/id/OIP.PAQOn_bSY3WxsAdGzo0c0AHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications",
+    "id": 5,
+    "description": "Video conferencing app for meetings, webinars, online classes, and remote collaboration.",
+    "size": 150,
+    "reviews": 600000,
+    "ratingAvg": 4.6,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 70000 },
+      { "name": "4 star", "count": 150000 },
+      { "name": "5 star", "count": 535000 }
+    ]
+  },
+  {
+    "image": "https://logowik.com/content/uploads/images/new-slack-logo-2019.jpg",
+    "title": "Slack",
+    "companyName": "Slack Technologies",
+    "id": 6,
+    "description": "Team communication and collaboration software with channels, messaging, and file sharing.",
+    "size": 250,
+    "reviews": 350000,
+    "ratingAvg": 4.5,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 175000 }
+    ]
+  },
+  {
+    "image": "https://th.bing.com/th?id=OIF.MPV29mxx%2fEI%2fArKc%2ftYWPg&cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "Notepad++",
+    "companyName": "Don Ho",
+    "id": 7,
+    "description": "Free source code editor and text editor with syntax highlighting for programming and coding tasks.",
+    "size": 50,
+    "reviews": 200000,
+    "ratingAvg": 4.8,
+    "downloads": "100M",
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 40000 },
+      { "name": "5 star", "count": 125000 }
+    ]
+  },
+  {
+    "image": "https://th.bing.com/th/id/R.92450803eb9e6eb73e2c353485b65d06?rik=k7pFByzp2IUlUw&pid=ImgRaw&r=0",
+    "title": "Adobe Acrobat Reader",
+    "companyName": "Adobe",
+    "id": 8,
+    "description": "Application to view, print, and annotate PDF documents. Also supports filling forms and signing PDFs digitally.",
+    "size": 180,
+    "reviews": 400000,
+    "ratingAvg": 4.7,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 12000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 120000 },
+      { "name": "5 star", "count": 218000 }
+    ]
+  },
+  {
+    "image": "https://www.fileeagle.com/data/2015/08/7-Zip.png",
+    "title": "7-Zip",
+    "companyName": "Igor Pavlov",
+    "id": 19,
+    "description": "File archiver with high compression ratio. Supports many formats like ZIP, 7z, TAR, etc.",
+    "size": 20,
+    "reviews": 85000,
+    "ratingAvg": 4.2,
+    "downloads": "80M",
+    "ratings": [
+      { "name": "1 star", "count": 4000 },
+      { "name": "2 star", "count": 6000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 37000 }
+    ]
+  },
+  {
+    "image": "https://tse2.mm.bing.net/th/id/OIP.Ixn-US8g_znUT0h0P1v2-gHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "VLC Media Player",
+    "companyName": "VideoLAN",
+    "id": 20,
+    "description": "Open source media player that plays almost any audio/video format, streaming and local files.",
+    "size": 40,
+    "reviews": 200000,
+    "ratingAvg": 4.7,
+    "downloads": "150M",
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 8000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 60000 },
+      { "name": "5 star", "count": 90000 }
+    ]
+  },
+  {
+    "image": "https://tse1.mm.bing.net/th/id/OIP.7zvxMPPH-Y-P4EfxD98kUAHaHa?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "GIMP",
+    "companyName": "The GIMP Team",
+    "id": 21,
+    "description": "Free and open source image editor, supports layers, brushes, plugins, and advanced image manipulation.",
+    "size": 500,
+    "reviews": 120000,
+    "ratingAvg": 4.4,
+    "downloads": "70M",
+    "ratings": [
+      { "name": "1 star", "count": 4000 },
+      { "name": "2 star", "count": 7000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 44000 },
+      { "name": "5 star", "count": 45000 }
+    ]
+  },
+  {
+    "image": "https://static.vecteezy.com/system/resources/previews/058/072/365/non_2x/obs-studio-icon-on-transparent-background-free-png.png",
+    "title": "OBS Studio",
+    "companyName": "Open Broadcaster Software",
+    "id": 22,
+    "description": "Free software for video recording and live streaming with many configuration options and plugins.",
+    "size": 300,
+    "reviews": 175000,
+    "ratingAvg": 4.5,
+    "downloads": "90M",
+    "ratings": [
+      { "name": "1 star", "count": 6000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 23000 },
+      { "name": "4 star", "count": 50000 },
+      { "name": "5 star", "count": 82000 }
+    ]
+  },
+  {
+    "image": "https://th.bing.com/th/id/OIP.b0eQCPtWejaAWmHYwoa5gQHaEK?w=321&h=180&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3",
+    "title": "Notion",
+    "companyName": "Notion Labs",
+    "id": 23,
+    "description": "All-in-one workspace for notes, docs, tasks, and databases with collaboration features.",
+    "size": 180,
+    "reviews": 230000,
+    "ratingAvg": 4.6,
+    "downloads": "120M",
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 70000 },
+      { "name": "5 star", "count": 90000 }
+    ]
+  },
+  {
+    "image": "https://logowik.com/content/uploads/images/jetbrains-intellij-idea6941.jpg",
+    "title": "JetBrains IntelliJ IDEA",
+    "companyName": "JetBrains",
+    "id": 24,
+    "description": "Full-featured Java IDE with smart code completion, error highlighting, version control integration and many tools.",
+    "size": 2000,
+    "reviews": 90000,
+    "ratingAvg": 4.6,
+    "downloads": "50M",
+    "ratings": [
+      { "name": "1 star", "count": 3000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 42000 }
+    ]
+  },
+  {
+    "image": "https://th.bing.com/th/id/OIP.eeoaek7Fs2h53SI6iSYpWAHaEK?o=7&cb=12rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "Adobe Premiere Pro",
+    "companyName": "Adobe",
+    "id": 25,
+    "description": "Video editing software for cutting, transitions, color correction, effects, and exporting in multiple formats.",
+    "size": 2500,
+    "reviews": 140000,
+    "ratingAvg": 4.5,
+    "downloads": "60M",
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 8000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 45000 },
+      { "name": "5 star", "count": 60000 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=640",
+    "title": "Atom Editor",
+    "companyName": "GitHub",
+    "id": 26,
+    "description": "Hackable text editor that supports many plugins and themes, especially popular for web dev and scripting.",
+    "size": 100,
+    "reviews": 80000,
+    "ratingAvg": 4.3,
+    "downloads": "40M",
+    "ratings": [
+      { "name": "1 star", "count": 4000 },
+      { "name": "2 star", "count": 6000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 33000 }
+    ]
+  }
+]

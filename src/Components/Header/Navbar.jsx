@@ -46,7 +46,7 @@ const Navbar = () => {
           <ul className="menu menu-horizontal px-1">{links}</ul>
         </div>
         <div className="navbar-end">
-          <a
+          <a href="https://github.com/Abdullah881485"
             className="btn text-white bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)]"
           >
             <Github size={25} className="bg-white rounded-full p-1 text-black "></Github> Contribute

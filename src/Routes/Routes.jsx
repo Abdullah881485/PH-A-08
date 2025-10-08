@@ -1,11 +1,11 @@
-import React from "react";
+import React, { Suspense } from "react";
 import { createBrowserRouter } from "react-router";
 import Root from "../Pages/Root/Root";
 import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 import Home from "../Pages/Home/Home";
 import AllApps from "../Pages/AllApps/AllApps";
 import Installations from "../Pages/Installations/Installations";
-
+const appData = fetch(`/public/Data/AllApp.json`).then(res => res.json());
 export const router = createBrowserRouter([
   {
     path: "/",
@@ -20,7 +20,9 @@ export const router = createBrowserRouter([
             },
             {
                 path: "app",
-                Component: AllApps,
+                element: <Suspense fallback={<h1 className="text-6xl text-center">Loading...</h1>}>
+                    <AllApps appData= {appData}></AllApps>
+                </Suspense>
             },
             {
                 path: "installation",
