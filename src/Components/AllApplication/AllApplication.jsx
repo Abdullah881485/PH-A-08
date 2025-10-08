@@ -30,8 +30,8 @@ const AllApplication = ({ allAppData }) => {
         </label>
       </div>
         <div className="grid grid-cols-4 gap-4 mt-10">
-          {allAppData .map((app) => (
-            <Application key={app.id} app={app}></Application>
+          {allAppData.map((app, index) => (
+            <Application key={`${app.id}-${index}`} app={app}></Application>
           ))}
         </div>
     </div>
