@@ -20,7 +20,7 @@ export const router = createBrowserRouter([
     children: [
       {
         index: true,
-        loader: () => fetch(`/public/Data/TrendingApp.json`),
+        loader: () => fetch(`Data/TrendingApp.json`),
         path: "/",
         Component: Home,
       },
@@ -33,12 +33,12 @@ export const router = createBrowserRouter([
         //     <AllApps appData={appData}></AllApps>
         //   </Suspense>
         // ),
-        loader: () => fetch(`/public/Data/AllApp.json`),
+        loader: () => fetch(`/Data/AllApp.json`),
         Component: AllApps
       },
       {
         path: "/installation",
-        loader: () => fetch(`/public/Data/AllApp.json`),
+        loader: () => fetch(`/Data/AllApp.json`),
         Component: Installations,
         // element: (
         //   <Suspense fallback={<h1 className="text-6xl text-center my-50 flex justify-center items-center w-full mx-auto">L <span><img className="w-14 animate-spin opacity-80" src="/src/assets/logo.png" alt="" /></span>oading</h1>}>
@@ -48,7 +48,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "/appDetails/:id",
-        loader: () => fetch(`/public/Data/AllApp.json`),
+        loader: () => fetch(`/Data/AllApp.json`),
         Component: AppDetails,
       },
     ],

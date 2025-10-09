@@ -2,6 +2,7 @@ import { useState } from "react";
 import Application from "../Application/Application";
 import { Link } from "react-router";
 import Loader from "../Fallback/Loader";
+import searchError from '../../assets/App-Error.png'
 
 
 const AllApplication = ({ allAppData }) => {
@@ -61,7 +62,7 @@ const AllApplication = ({ allAppData }) => {
           ))
         ) : (
           <div className="flex flex-col items-center gap-5 col-span-4">
-            <img className="w-1/4" src="/src/assets/App-Error.png" alt="" />
+            <img className="w-1/4" src={searchError} alt="" />
             <h1 className="text-3xl font-bold">OPPS!! APP NOT FOUND</h1>
             <p className="text-gray-500">
               The App you are requesting is not found on our system. please try

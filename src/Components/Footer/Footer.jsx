@@ -1,5 +1,5 @@
 import React from "react";
-
+import logo from '../../assets/logo.png'
 const Footer = () => {
   return (
     <footer className="footer footer-horizontal footer-center bg-[#001931] text-white shadow-md text-base-content rounded p-10">
@@ -48,7 +48,7 @@ const Footer = () => {
       </nav>
       <aside>
         <p className="flex">
-          Copyright © {new Date().getFullYear()} - All right reserved <img className="w-6 mx-1 animate-spin hidden md:block" src="/src/assets/logo.png" alt="" /> HERO.IO
+          Copyright © {new Date().getFullYear()} - All right reserved <img className="w-6 mx-1 animate-spin hidden md:block" src={logo} alt="" /> HERO.IO
           
         </p>
       </aside>

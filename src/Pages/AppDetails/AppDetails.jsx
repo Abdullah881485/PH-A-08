@@ -1,5 +1,8 @@
 import React, { useState } from "react";
-import { Link, useLoaderData, useParams } from "react-router";
+import { useLoaderData, useParams } from "react-router";
+import download from '../../assets/icon-downloads.png'
+import rating from '../../assets/icon-ratings.png'
+import review from '../../assets/icon-review.png'
 import {
   BarChart,
   Bar,
@@ -72,7 +75,7 @@ const AppDetails = () => {
             <div className="flex flex-col items-center justify-center text-center gap-2">
               <img
                 className="w-8"
-                src="/src/assets/icon-downloads.png"
+                src={download}
                 alt=""
               />
               <p className="text-[#627382] text-[14px] lg:text-[16px] ">
@@ -83,7 +86,7 @@ const AppDetails = () => {
               </h1>
             </div>
             <div className="flex flex-col items-center justify-center text-center gap-2">
-              <img className="w-8" src="/src/assets/icon-ratings.png" alt="" />
+              <img className="w-8" src={rating} alt="" />
               <p className="text-[#627382] text-[14px] lg:text-[16px] ">
                 Average Ratings
               </p>
@@ -92,7 +95,7 @@ const AppDetails = () => {
               </h1>
             </div>
             <div className="flex flex-col items-center justify-center text-center gap-2">
-              <img className="w-8" src="/src/assets/icon-review.png" alt="" />
+              <img className="w-8" src={review} alt="" />
               <p className="text-[#627382] text-[14px] lg:text-[16px] ">
                 Total Reviews
               </p>

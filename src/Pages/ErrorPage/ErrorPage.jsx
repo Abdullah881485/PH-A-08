@@ -1,5 +1,6 @@
 import React from "react";
 import { useNavigate } from "react-router";
+import Apperror from '../../assets/error-404.png'
 
 const ErrorPage = () => {
   const navigate = useNavigate();
@@ -7,7 +8,7 @@ const ErrorPage = () => {
   return ( 
     <div className="flex flex-col gap-6 justify-center items-center mt-20 text-center px-4 pb-50">
       <img
-        src="/src/assets/error-404.png"
+        src={Apperror}
         alt="Error"
         className="w-80 max-w-full"
       />

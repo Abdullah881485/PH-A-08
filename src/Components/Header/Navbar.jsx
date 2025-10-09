@@ -1,6 +1,7 @@
 import React from "react";
 import { NavLink } from "react-router";
 import "./Navbar.css"
+import logo from '../../assets/logo.png';
 
 const Navbar = () => {
   const links = (
@@ -39,7 +40,7 @@ const Navbar = () => {
               {links}
             </ul>
           </div>
-          <a className=" flex justify-center items-center text-xl font-bold"><img className="w-8 lg:w-10" src="/src/assets/logo.png" alt="" /><span className="bg-gradient-to-r from-[#632ee3] to-[#9f62f2] bg-clip-text text-transparent">HERO.IO</span></a>
+          <a className=" flex justify-center items-center text-xl font-bold"><img className="w-8 lg:w-10" src={logo} alt="" /><span className="bg-gradient-to-r from-[#632ee3] to-[#9f62f2] bg-clip-text text-transparent">HERO.IO</span></a>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">{links}</ul>
