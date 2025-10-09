@@ -5,8 +5,8 @@ const InstallUI = ({ app , handleUninstall }) => {
 
   return (
     <div>
-      <div className="flex justify-between items-center bg-white p-5 rounded-lg">
-        <div className="flex gap-5 items-center">
+      <div className="flex flex-col lg:flex-row gap-5 text-center font-medium lg:text-start justify-between items-center bg-white p-5 rounded-lg">
+        <div className="flex flex-col lg:flex-row gap-5 items-center">
           <img
             className="w-20 h-20 rounded-md bg-gray-300 object-cover"
             src={app.image}

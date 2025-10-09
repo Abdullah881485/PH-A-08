@@ -1,4 +1,3 @@
-import { Github } from "lucide-react";
 import React from "react";
 import { NavLink } from "react-router";
 import "./Navbar.css"
@@ -40,16 +39,16 @@ const Navbar = () => {
               {links}
             </ul>
           </div>
-          <a className=" flex justify-center items-center text-xl font-bold"><img className="w-10" src="/src/assets/logo.png" alt="" /><span className="bg-gradient-to-r from-[#632ee3] to-[#9f62f2] bg-clip-text text-transparent">HERO.IO</span></a>
+          <a className=" flex justify-center items-center text-xl font-bold"><img className="w-8 lg:w-10" src="/src/assets/logo.png" alt="" /><span className="bg-gradient-to-r from-[#632ee3] to-[#9f62f2] bg-clip-text text-transparent">HERO.IO</span></a>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">{links}</ul>
         </div>
         <div className="navbar-end">
           <a href="https://github.com/Abdullah881485"
-            className="btn text-white bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)]"
+            className="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl flex items-center justify-center text-white bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)]"
           >
-            <Github size={25} className="bg-white rounded-full p-1 text-black "></Github> Contribute
+            <i className="fa-brands fa-github"></i> Contribute
           </a>
         </div>
       </div>

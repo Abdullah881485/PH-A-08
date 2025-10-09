@@ -1,21 +1,34 @@
 import React from "react";
 import Navbar from "../../Components/Header/Navbar";
-import { Outlet } from "react-router";
+import { Outlet, useNavigation} from "react-router";
 import Footer from "../../Components/Footer/Footer";
+import { ThreeCircles } from "react-loader-spinner";
+import ErrorPage from "../ErrorPage/ErrorPage";
 
 const Root = () => {
+  const navigation = useNavigation();
+  const isLoading = navigation.state === "loading";
+
   return (
-    <div>
-      <Navbar></Navbar>
-      <div>
-        {navigation.state === "loading" && (
-          <div className="fixed top-0 left-0 w-full h-full flex items-center justify-center bg-white bg-opacity-50 z-50">
-            <h1 className="text-6xl text-center">Loading...</h1>
+    <div className="min-h-screen flex flex-col">
+      <Navbar />
+      <main className="flex-grow relative">
+        {isLoading ? (
+          <div className="flex justify-center items-center py-40">
+            <ThreeCircles
+              visible={true}
+              height="100"
+              width="100"
+              color="#001931"
+              ariaLabel="three-circles-loading"
+            />
           </div>
+        ) : (
+          <Outlet />
         )}
-        <Outlet />
-      </div>
-      <Footer></Footer>
+      </main>
+
+      <Footer />
     </div>
   );
 };

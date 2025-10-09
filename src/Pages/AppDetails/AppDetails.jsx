@@ -39,8 +39,8 @@ const AppDetails = () => {
 
   return (
     <div className="w-[90%] mx-auto my-10">
-      <div className="flex gap-10 items-center border-b-2 border-gray-300 pb-10">
-        <img className="rounded-xl w-[30%]" src={appDetails.image} alt="" />
+      <div className="flex flex-col lg:flex-row gap-10 items-center border-b-2 border-gray-300 pb-10">
+        <img className="rounded-xl w-[40%] lg:w-[30%]" src={appDetails.image} alt="" />
         <div className="w-full ">
           <div className="flex flex-col gap-2 pb-10 border-b-2 border-gray-300 w-full">
             <h1 className="text-3xl font-bold">{appDetails.title}</h1>
@@ -54,25 +54,25 @@ const AppDetails = () => {
               </a>
             </p>
           </div>
-          <div className="flex gap-10 my-5">
-            <div className="flex flex-col items-center gap-2">
+          <div className="flex justify-center md:justify-normal gap-3 lg:gap-10 my-5">
+            <div className="flex flex-col items-center justify-center text-center gap-2">
               <img
                 className="w-8"
                 src="/src/assets/icon-downloads.png"
                 alt=""
               />
-              <p className="text-[#627382]">Downloads</p>
-              <h1 className="text-3xl font-bold">{appDetails.downloads}</h1>
+              <p className="text-[#627382] text-[14px] lg:text-[16px] ">Downloads</p>
+              <h1 className=" text-2xl lg:text-3xl font-bold">{appDetails.downloads}</h1>
             </div>
-            <div className="flex flex-col items-center gap-2">
+            <div className="flex flex-col items-center justify-center text-center gap-2">
               <img className="w-8" src="/src/assets/icon-ratings.png" alt="" />
-              <p className="text-[#627382]">Average Ratings</p>
-              <h1 className="text-3xl font-bold">{appDetails.ratingAvg}</h1>
+              <p className="text-[#627382] text-[14px] lg:text-[16px] ">Average Ratings</p>
+              <h1 className="text-2xl lg:text-3xl font-bold">{appDetails.ratingAvg}</h1>
             </div>
-            <div className="flex flex-col items-center gap-2">
+            <div className="flex flex-col items-center justify-center text-center gap-2">
               <img className="w-8" src="/src/assets/icon-review.png" alt="" />
-              <p className="text-[#627382]">Total Reviews</p>
-              <h1 className="text-3xl font-bold">{appDetails.reviews}</h1>
+              <p className="text-[#627382] text-[14px] lg:text-[16px] ">Total Reviews</p>
+              <h1 className="text-2xl lg:text-3xl font-bold">{appDetails.reviews}</h1>
             </div>
           </div>
           <button

@@ -8,10 +8,10 @@ const AllApplication = ({ allAppData }) => {
     const term = search.trim().toLowerCase();
     // console.log(term);
     const searchedAppData = term.length > 0 ? allAppData.filter(app => app.title.toLowerCase().includes(term)) : allAppData;
-
+  
   return (
     <div>
-      <div className="flex justify-between items-center">
+      <div className="flex flex-col gap-5 lg:gap-0 lg:flex-row justify-between items-center">
         <h1 className="text-xl font-semibold">
           ({searchedAppData.length}) Apps Found
         </h1>
@@ -35,7 +35,7 @@ const AllApplication = ({ allAppData }) => {
           <input value={search} onChange={e => setSearch(e.target.value)} type="search" required placeholder="Search Apps" />
         </label>
       </div>
-        <div className="grid grid-cols-4 gap-4 mt-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
           {
             searchedAppData.length > 0 ? searchedAppData.map(app => <Application app={app} key={app.id}></Application>):
              <div className="flex flex-col items-center gap-5 col-span-4">

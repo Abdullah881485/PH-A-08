@@ -1,21 +1,29 @@
 import { useEffect, useState } from "react";
-import { useLoaderData } from "react-router";
 import { getStoredData } from "../../utility/storedData";
 import InstallUI from "./InstallUI";
+import Loader from "../../Components/Fallback/Loader";
+import { useLoaderData } from "react-router";
 
 const Installations = () => {
   const allAppData = useLoaderData();
+  // console.log(allAppData);
+  
   const [installList, setInstallList] = useState([]);
   const [sortOrder, setSortOrder] = useState('none')
+  const [isLoading, setIsLoading] = useState(true)
 
   useEffect(() => {
+    setIsLoading(true)
     const storedApps = getStoredData();
     const convertedStoredApps = storedApps.map((id) => parseInt(id));
     const installationApps = allAppData.filter((app) =>
       convertedStoredApps.includes(app.id)
     );
+    setTimeout(() => {
     setInstallList(installationApps);
-  }, []);
+    setIsLoading(false);
+  }, 400);
+  }, [allAppData]);
 
   const handleUninstall = (id) => {
         const storedApps = localStorage.getItem("installedApps");
@@ -54,7 +62,7 @@ const Installations = () => {
         Explore All Trending Apps on the Market developed by us
       </p>
       <div>
-        <div className="flex justify-between items-center my-5 w-full">
+        <div className="flex flex-col lg:flex-row gap-4 justify-between items-center my-5 w-full">
           <h1 className="text-xl font-bold">{sortedApps.length} App Found</h1>
           <label className="select flex gap-3 items-center max-w-xs w-full">
             <select value={sortOrder} onChange={e => setSortOrder(e.target.value)}>
@@ -65,10 +73,13 @@ const Installations = () => {
           </select>
           </label>
         </div>
-        <div className="flex flex-col gap-5">
-          {sortedApps.map((app) => (
+        <div className="flex w-full mx-auto flex-col gap-5">
+          {
+            isLoading ? (<Loader></Loader>) : (sortedApps.map((app) => (
             <InstallUI handleUninstall={handleUninstall} app={app} key={app.id}></InstallUI>
-          ))}
+          )))
+
+          }
         </div>
       </div>
     </div>

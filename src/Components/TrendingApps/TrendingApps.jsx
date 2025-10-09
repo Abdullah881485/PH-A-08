@@ -11,7 +11,7 @@ const TrendingApps = ({Data}) => {
             <h1 className="text-center text-3xl font-bold">All Trending Apps</h1>
             <p className="text-center text-[#627382] py-5"> Explore All Trending Apps on the Market developed by us</p>
             <Suspense fallback={<h1>Loading...</h1>}>
-                <div className="grid grid-cols-4 gap-4">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
                     {
                     Data.map(trendApp => <TrendingApp key={trendApp.id} trendApp={trendApp}></TrendingApp>)
                     }
