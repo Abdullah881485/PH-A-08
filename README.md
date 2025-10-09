@@ -12,7 +12,7 @@ Technologies Used :
 
 => React.js
 
-=> React Router DOM
+=> React Router
 
 => Tailwind CSS
 
