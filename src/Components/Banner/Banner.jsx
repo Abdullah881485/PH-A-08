@@ -5,8 +5,8 @@ const Banner = () => {
             <h1 className='text-5xl font-bold'>We Build <br /> <span className='bg-gradient-to-r from-[#632ee3] to-[#9f62f2] bg-clip-text text-transparent'>Productive </span>Apps</h1>
             <p className='text-[#627382]'>At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.Our goal is to turn your ideas into digital experiences that truly make an impact.</p>
             <div className='flex justify-center items-center gap-5'>
-                <button className=' btn  '><img className='w-5' src="/src/assets/Group.png" alt="" />Google Play</button>
-                <button className=' btn '><img className='w-5' src="/src/assets/fi_5977575.png" alt="" />App Store</button>
+                <a href='https://play.google.com/store' className=' btn  '><img className='w-5' src="/src/assets/Group.png" alt="" />Google Play</a>
+                <a href='https://www.apple.com/app-store/' className=' btn '><img className='w-5' src="/src/assets/fi_5977575.png" alt="" />App Store</a>
             </div>
             <img className='w-[70%]' src="/src/assets/hero.png" alt="" />
         </div>

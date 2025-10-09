@@ -1,12 +1,51 @@
-
-// import { useLoaderData, useParams } from "react-router";
+import { useEffect, useState } from "react";
+import { useLoaderData } from "react-router";
+import { getStoredData } from "../../utility/storedData";
+import InstallUI from "./InstallUI";
 
 const Installations = () => {
-//   const allInstalledApp = [];
-//   const allAppData = useLoaderData();;
-//   const { id } = useParams();
-//   const appDetails = allAppData.find((app) => app.id === parseInt(id));
-//   allInstalledApp.push(appDetails);
+  const allAppData = useLoaderData();
+  const [installList, setInstallList] = useState([]);
+  const [sortOrder, setSortOrder] = useState('none')
+
+  useEffect(() => {
+    const storedApps = getStoredData();
+    const convertedStoredApps = storedApps.map((id) => parseInt(id));
+    const installationApps = allAppData.filter((app) =>
+      convertedStoredApps.includes(app.id)
+    );
+    setInstallList(installationApps);
+  }, []);
+
+  const handleUninstall = (id) => {
+        const storedApps = localStorage.getItem("installedApps");
+        const appDetails = localStorage.getItem("appDetails");
+        if(appDetails){
+          const details = JSON.parse(appDetails);
+          if(details.id === id){
+            localStorage.removeItem("appDetails");
+          }
+        }
+        if (storedApps) {
+          const installedAppsArray = JSON.parse(storedApps);
+          const updatedAppsArray = installedAppsArray.filter(appId => appId !== id);
+          localStorage.setItem("installedApps", JSON.stringify(updatedAppsArray));
+        }
+        setInstallList(prev => prev.filter(app => app.id !== id))
+        alert(`app with id ${id} uninstalled successfully`);
+    } 
+
+  const sortedApps = (() => {
+    if (sortOrder === 'low to high') {
+      return [...installList].sort((a,b) => a.ratingAvg - b.ratingAvg)
+    } 
+    else if (sortOrder === 'high to low') {
+      return [...installList].sort((a,b) => b.ratingAvg - a.ratingAvg)
+    }
+    else {
+      return installList;
+    }
+  })();
 
   return (
     <div className="w-[90%] mx-auto my-10 flex flex-col gap-5">
@@ -16,30 +55,20 @@ const Installations = () => {
       </p>
       <div>
         <div className="flex justify-between items-center my-5 w-full">
-          <h1 className="text-xl font-bold">
-            {/* {allInstalledApp.length} App Found */}
-          </h1>
-          <select
-            defaultValue="Server location"
-            className="select select-neutral"
-          >
-            <option disabled={true}>Server location</option>
-            <option>North America</option>
-            <option>EU west</option>
-            <option>South East Asia</option>
-          </select>
-        </div>
+          <h1 className="text-xl font-bold">{sortedApps.length} App Found</h1>
+          <label className="select flex gap-3 items-center max-w-xs w-full">
+            <select value={sortOrder} onChange={e => setSortOrder(e.target.value)}>
+            <option value="none">Sort By Ratings</option>
+            <option value="low to high">Low-&gt;High</option>
+            <option value="high to low">High-&gt;Low</option>
 
-        <div>
-          <div>
-            <div>
-                {/* <img src={appDetails.image} alt="" /> */}
-                {/* <div>{appDetails.title}</div> */}
-            </div>
-            <button className="bg-[#00D390] px-5 py-2 rounded-md text-white font-semibold cursor-pointer">
-              Uninstall
-            </button>
-          </div>
+          </select>
+          </label>
+        </div>
+        <div className="flex flex-col gap-5">
+          {sortedApps.map((app) => (
+            <InstallUI handleUninstall={handleUninstall} app={app} key={app.id}></InstallUI>
+          ))}
         </div>
       </div>
     </div>

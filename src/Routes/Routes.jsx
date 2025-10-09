@@ -26,7 +26,7 @@ export const router = createBrowserRouter([
         path: "/app",
         element: (
           <Suspense
-            fallback={<h1 className="text-6xl text-center">Loading...</h1>}
+            fallback={<h1 className="text-6xl text-center my-50">Loading...</h1>}
           >
             <AllApps appData={appData}></AllApps>
           </Suspense>
@@ -34,11 +34,13 @@ export const router = createBrowserRouter([
       },
       {
         path: "/installation",
-        element: <Installations></Installations>
+        loader: () => fetch(`/public/Data/AllApp.json`),
+        Component: Installations,
       },
       {
         path: "/appDetails/:id",
-        element: <AppDetails appData={appData}></AppDetails>,
+        loader: () => fetch(`/public/Data/AllApp.json`),
+        Component: AppDetails,
       },
     ],
   },

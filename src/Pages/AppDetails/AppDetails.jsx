@@ -1,5 +1,5 @@
-import React, { use, useState } from "react";
-import { Link, useParams } from "react-router";
+import React, { useState } from "react";
+import { Link, useLoaderData, useParams } from "react-router";
 import {
   BarChart,
   Bar,
@@ -11,23 +11,36 @@ import {
   Legend,
   ResponsiveContainer,
 } from "recharts";
+import { setStoredData } from "../../utility/storedData";
 
-const AppDetails = ({ appData}) => {
-    const [installedApps, setInstalledApps] = useState(false);
-  const Data = use(appData);
+const AppDetails = () => {
+  const appData = useLoaderData();
+  
+  const [installedApps, setInstalledApps] = useState(false);
+  const Data = appData;
   const { id } = useParams();
   const checkId = parseInt(id);
   const appDetails = Data.find((app) => app.id === checkId);
-  const handleInstall = (id) => {
-    setInstalledApps(true);
-    alert(`app with id ${id} installed successfully`);
+  const handleInstall = (clickID) => {
+    const storeDetails = Data.find(app => app.id === clickID)
+    localStorage.setItem("appDetails", JSON.stringify(storeDetails));
+    const success = setStoredData(clickID);
 
+
+  if (success) {
+    setInstalledApps(true);
+    alert(`App with id ${clickID} installed successfully`);
+  } else {
+    alert(`App with id ${clickID} is already installed`);
   }
+};
+
+  const ratingsData = [...appDetails.ratings].reverse();
 
   return (
     <div className="w-[90%] mx-auto my-10">
       <div className="flex gap-10 items-center border-b-2 border-gray-300 pb-10">
-        <img  className="rounded-xl w-[30%]" src={appDetails.image} alt="" />
+        <img className="rounded-xl w-[30%]" src={appDetails.image} alt="" />
         <div className="w-full ">
           <div className="flex flex-col gap-2 pb-10 border-b-2 border-gray-300 w-full">
             <h1 className="text-3xl font-bold">{appDetails.title}</h1>
@@ -62,7 +75,11 @@ const AppDetails = ({ appData}) => {
               <h1 className="text-3xl font-bold">{appDetails.reviews}</h1>
             </div>
           </div>
-          <button disabled={installedApps} onClick={() => handleInstall(appDetails.id)} className="bg-[#00D390] px-5 py-2 rounded-md text-white font-semibold cursor-pointer">
+          <button
+            disabled={installedApps}
+            onClick={() => handleInstall(appDetails.id)}
+            className={`bg-[#00D390] px-5 py-2 rounded-md text-white font-semibold cursor-pointer ${installedApps ? "hover:scale-0 duration-0 opacity-70": "hover:scale-105 duration-300"}`}
+          >
             {installedApps ? "Installed" : `Install Now (${appDetails.size})`}
           </button>
         </div>
@@ -73,13 +90,18 @@ const AppDetails = ({ appData}) => {
           <h1 className="text-xl font-bold">Ratings</h1>
           <ResponsiveContainer width="100%" height={350}>
             <BarChart
-              data={appDetails.ratings}
+              data={ratingsData}
               layout="vertical"
               margin={{ top: 5, right: 0, left: 0, bottom: 5 }}
             >
               {/* <CartesianGrid strokeDasharray="3 3" /> */}
               <XAxis type="number" axisLine={false} tickLine={false} />
-              <YAxis dataKey="name" type="category" axisLine={false} tickLine={false} />
+              <YAxis
+                dataKey="name"
+                type="category"
+                axisLine={false}
+                tickLine={false}
+              />
               <Tooltip />
               <Legend />
               <Bar dataKey="count" fill="#ff9800" />
@@ -88,10 +110,10 @@ const AppDetails = ({ appData}) => {
         </div>
       </div>
 
-        <div>
-            <h1 className="text-xl font-bold">Description</h1>
-            <p className="text-gray-500 my-5">{appDetails.description}</p>
-        </div>
+      <div>
+        <h1 className="text-xl font-bold">Description</h1>
+        <p className="text-gray-500 my-5">{appDetails.description}</p>
+      </div>
     </div>
   );
 };

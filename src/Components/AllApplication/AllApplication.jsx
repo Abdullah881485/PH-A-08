@@ -1,13 +1,19 @@
 
+import { useState } from "react";
 import Application from "../Application/Application";
+import { Link } from "react-router";
 
 const AllApplication = ({ allAppData }) => {    
-    
+    const [search, setSearch] = useState('')
+    const term = search.trim().toLowerCase();
+    // console.log(term);
+    const searchedAppData = term.length > 0 ? allAppData.filter(app => app.title.toLowerCase().includes(term)) : allAppData;
+
   return (
     <div>
       <div className="flex justify-between items-center">
         <h1 className="text-xl font-semibold">
-          ({allAppData .length}) Apps Found
+          ({searchedAppData.length}) Apps Found
         </h1>
         <label className="input">
           <svg
@@ -26,13 +32,19 @@ const AllApplication = ({ allAppData }) => {
               <path d="m21 21-4.3-4.3"></path>
             </g>
           </svg>
-          <input type="search" required placeholder="Search Apps" />
+          <input value={search} onChange={e => setSearch(e.target.value)} type="search" required placeholder="Search Apps" />
         </label>
       </div>
         <div className="grid grid-cols-4 gap-4 mt-10">
-          {allAppData.map((app, index) => (
-            <Application key={`${app.id}-${index}`} app={app}></Application>
-          ))}
+          {
+            searchedAppData.length > 0 ? searchedAppData.map(app => <Application app={app} key={app.id}></Application>):
+             <div className="flex flex-col items-center gap-5 col-span-4">
+              <img className="w-1/4" src="/src/assets/App-Error.png" alt="" />
+              <h1 className="text-3xl font-bold">OPPS!! APP NOT FOUND</h1>
+              <p className="text-gray-500">The App you are requesting is not found on our system.  please try another apps</p>
+              <Link className="btn text-white bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)]" to="/">Back Home</Link>
+             </div>
+          }
         </div>
     </div>
   );
