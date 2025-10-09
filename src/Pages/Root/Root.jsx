@@ -3,7 +3,7 @@ import Navbar from "../../Components/Header/Navbar";
 import { Outlet, useNavigation} from "react-router";
 import Footer from "../../Components/Footer/Footer";
 import { ThreeCircles } from "react-loader-spinner";
-import ErrorPage from "../ErrorPage/ErrorPage";
+// import ErrorPage from "../ErrorPage/ErrorPage";
 
 const Root = () => {
   const navigation = useNavigation();

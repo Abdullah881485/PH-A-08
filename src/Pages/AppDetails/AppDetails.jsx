@@ -12,35 +12,49 @@ import {
   ResponsiveContainer,
 } from "recharts";
 import { setStoredData } from "../../utility/storedData";
+import { toast, ToastContainer, Zoom } from "react-toastify";
 
 const AppDetails = () => {
   const appData = useLoaderData();
-  
+
   const [installedApps, setInstalledApps] = useState(false);
   const Data = appData;
   const { id } = useParams();
   const checkId = parseInt(id);
   const appDetails = Data.find((app) => app.id === checkId);
   const handleInstall = (clickID) => {
-    const storeDetails = Data.find(app => app.id === clickID)
+    const storeDetails = Data.find((app) => app.id === clickID);
     localStorage.setItem("appDetails", JSON.stringify(storeDetails));
     const success = setStoredData(clickID);
 
-
-  if (success) {
-    setInstalledApps(true);
-    alert(`App with id ${clickID} installed successfully`);
-  } else {
-    alert(`App with id ${clickID} is already installed`);
-  }
-};
+    if (success) {
+      setInstalledApps(true);
+      toast(`${storeDetails.title} Installed Successfully`);
+    } else {
+      toast(`${storeDetails.title} already Installed`, {
+        position: "top-center",
+        autoClose: 3000,
+        hideProgressBar: false,
+        closeOnClick: false,
+        pauseOnHover: true,
+        draggable: true,
+        progress: undefined,
+        theme: "dark",
+        transition: Zoom,
+      });
+    }
+  };
 
   const ratingsData = [...appDetails.ratings].reverse();
 
   return (
     <div className="w-[90%] mx-auto my-10">
       <div className="flex flex-col lg:flex-row gap-10 items-center border-b-2 border-gray-300 pb-10">
-        <img className="rounded-xl w-[40%] lg:w-[30%]" src={appDetails.image} alt="" />
+        <img
+          className="rounded-xl w-[40%] lg:w-[30%]"
+          src={appDetails.image}
+          alt=""
+        />
         <div className="w-full ">
           <div className="flex flex-col gap-2 pb-10 border-b-2 border-gray-300 w-full">
             <h1 className="text-3xl font-bold">{appDetails.title}</h1>
@@ -61,24 +75,40 @@ const AppDetails = () => {
                 src="/src/assets/icon-downloads.png"
                 alt=""
               />
-              <p className="text-[#627382] text-[14px] lg:text-[16px] ">Downloads</p>
-              <h1 className=" text-2xl lg:text-3xl font-bold">{appDetails.downloads}</h1>
+              <p className="text-[#627382] text-[14px] lg:text-[16px] ">
+                Downloads
+              </p>
+              <h1 className=" text-2xl lg:text-3xl font-bold">
+                {appDetails.downloads}
+              </h1>
             </div>
             <div className="flex flex-col items-center justify-center text-center gap-2">
               <img className="w-8" src="/src/assets/icon-ratings.png" alt="" />
-              <p className="text-[#627382] text-[14px] lg:text-[16px] ">Average Ratings</p>
-              <h1 className="text-2xl lg:text-3xl font-bold">{appDetails.ratingAvg}</h1>
+              <p className="text-[#627382] text-[14px] lg:text-[16px] ">
+                Average Ratings
+              </p>
+              <h1 className="text-2xl lg:text-3xl font-bold">
+                {appDetails.ratingAvg}
+              </h1>
             </div>
             <div className="flex flex-col items-center justify-center text-center gap-2">
               <img className="w-8" src="/src/assets/icon-review.png" alt="" />
-              <p className="text-[#627382] text-[14px] lg:text-[16px] ">Total Reviews</p>
-              <h1 className="text-2xl lg:text-3xl font-bold">{appDetails.reviews}</h1>
+              <p className="text-[#627382] text-[14px] lg:text-[16px] ">
+                Total Reviews
+              </p>
+              <h1 className="text-2xl lg:text-3xl font-bold">
+                {appDetails.reviews}
+              </h1>
             </div>
           </div>
           <button
             disabled={installedApps}
             onClick={() => handleInstall(appDetails.id)}
-            className={`bg-[#00D390] px-5 py-2 rounded-md text-white font-semibold cursor-pointer ${installedApps ? "hover:scale-0 duration-0 opacity-70": "hover:scale-105 duration-300"}`}
+            className={`bg-[#00D390] px-5 py-2 rounded-md text-white font-semibold cursor-pointer ${
+              installedApps
+                ? "hover:scale-0 duration-0 opacity-70"
+                : "hover:scale-105 duration-300"
+            }`}
           >
             {installedApps ? "Installed" : `Install Now (${appDetails.size})`}
           </button>
@@ -114,6 +144,19 @@ const AppDetails = () => {
         <h1 className="text-xl font-bold">Description</h1>
         <p className="text-gray-500 my-5">{appDetails.description}</p>
       </div>
+      <ToastContainer
+        position="top-center"
+        autoClose={3000}
+        hideProgressBar={false}
+        newestOnTop={false}
+        closeOnClick={false}
+        rtl={false}
+        pauseOnFocusLoss
+        draggable
+        pauseOnHover
+        theme="light"
+        transition={Zoom}
+      ></ToastContainer>
     </div>
   );
 };

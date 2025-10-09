@@ -1,14 +1,14 @@
 [
   {
-    "image": "https://tse3.mm.bing.net/th/id/OIP.XU6VzZhw-JgyPGAjhyQN1QHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "image": "https://th.bing.com/th/id/OIP.XU6VzZhw-JgyPGAjhyQN1QHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
     "title": "Microsoft Word",
     "companyName": "Microsoft",
     "id": 1,
-    "description": "Word processing application for creating documents, reports, and resumes with rich formatting options.",
-    "size": 400,
-    "reviews": 500000,
+    "description": "Microsoft Word is a widely used word processing application that enables users to create, edit, and format documents such as reports, letters, essays, and resumes. It offers advanced tools for formatting, spell-check, grammar correction, and collaborative editing. Word supports multimedia integration, tables, charts, and SmartArt to enhance document presentation. It seamlessly integrates with other Microsoft Office apps like Excel and PowerPoint. Its cloud features allow real-time collaboration, file sharing, and access from multiple devices. Word is essential for students, professionals, and businesses worldwide for efficient document creation, editing, and communication.",
+    "size": "400 MB",
+    "reviews": "500K",
     "ratingAvg": 4.7,
-    "downloads": "1B",
+    "downloads": "250M", "downloadsnum": 250000000,
     "ratings": [
       { "name": "1 star", "count": 10000 },
       { "name": "2 star", "count": 15000 },
@@ -22,11 +22,11 @@
     "title": "Google Chrome",
     "companyName": "Google LLC",
     "id": 2,
-    "description": "Fast and secure web browser for browsing, searching, and accessing web applications efficiently.",
-    "size": 200,
-    "reviews": 1000000,
+    "description": "Google Chrome is a fast, secure, and reliable web browser designed to deliver smooth internet experiences across devices. It features tabbed browsing, synchronization of bookmarks, history, and passwords, and a vast library of extensions and add-ons. Chrome offers incognito mode for private browsing and supports modern web standards, enabling smooth performance for web apps, streaming, and online gaming. Developers use Chrome DevTools for debugging and optimizing websites. Its combination of speed, security, and flexibility makes Chrome one of the most popular web browsers globally, trusted by millions for everyday internet access and productivity.",
+    "size": "200 MB",
+    "reviews": "1M",
     "ratingAvg": 4.8,
-    "downloads": "3B",
+    "downloads": "500M", "downloadsnum": 500000000,
     "ratings": [
       { "name": "1 star", "count": 20000 },
       { "name": "2 star", "count": 25000 },
@@ -36,33 +36,15 @@
     ]
   },
   {
-    "image": "https://tse3.mm.bing.net/th/id/OIP.oMIyax81DdqUednmAQdy6QHaHa?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
-    "title": "Adobe Photoshop",
-    "companyName": "Adobe",
-    "id": 3,
-    "description": "Professional photo editing software used for image manipulation, graphic design, and creative projects.",
-    "size": 2000,
-    "reviews": 400000,
-    "ratingAvg": 4.6,
-    "downloads": "500M",
-    "ratings": [
-      { "name": "1 star", "count": 15000 },
-      { "name": "2 star", "count": 20000 },
-      { "name": "3 star", "count": 50000 },
-      { "name": "4 star", "count": 120000 },
-      { "name": "5 star", "count": 295000 }
-    ]
-  },
-  {
     "image": "https://tse3.mm.bing.net/th/id/OIP.hr6YNf38WBJ0qSAP7aIaPgHaEK?cb=12&w=2048&h=1152&rs=1&pid=ImgDetMain&o=7&rm=3",
     "title": "Microsoft Excel",
     "companyName": "Microsoft",
     "id": 4,
-    "description": "Spreadsheet software for data organization, calculations, charts, and business analytics.",
-    "size": 350,
-    "reviews": 450000,
+    "description": "Microsoft Excel is a spreadsheet application used globally for data organization, analysis, and visualization. Users can input numbers, text, and formulas, create charts, pivot tables, and use functions for calculations and data modeling. Excel supports automation through macros and integrates with other Microsoft Office apps for enhanced productivity. It is widely used in finance, accounting, research, and business analytics. Features like conditional formatting, data validation, and collaboration tools make it an essential software for professionals, students, and organizations looking to manage and analyze data effectively and efficiently.",
+    "size": "350 MB",
+    "reviews": "450K",
     "ratingAvg": 4.7,
-    "downloads": "1B",
+    "downloads": "40M", "downloadsnum": 40000000,
     "ratings": [
       { "name": "1 star", "count": 10000 },
       { "name": "2 star", "count": 15000 },
@@ -76,11 +58,11 @@
     "title": "Zoom",
     "companyName": "Zoom Video Communications",
     "id": 5,
-    "description": "Video conferencing app for meetings, webinars, online classes, and remote collaboration.",
-    "size": 150,
-    "reviews": 600000,
+    "description": "Zoom is a video conferencing application widely used for meetings, webinars, online classes, and remote collaboration. It offers HD video and audio, screen sharing, chat, breakout rooms, and recording options. Zoom integrates with calendars and productivity tools for easy scheduling. Features such as virtual backgrounds, waiting rooms, and transcription enhance professional communication. Its cross-platform compatibility allows participants to join from computers, tablets, and smartphones. Zoom has become an essential tool for businesses, educators, and individuals seeking reliable, scalable, and user-friendly solutions for virtual meetings and remote communication globally.",
+    "size": "150 MB",
+    "reviews": "600K",
     "ratingAvg": 4.6,
-    "downloads": "1B",
+    "downloads": "300M", "downloadsnum": 300000000,
     "ratings": [
       { "name": "1 star", "count": 20000 },
       { "name": "2 star", "count": 25000 },
@@ -90,57 +72,75 @@
     ]
   },
   {
-    "image": "https://logowik.com/content/uploads/images/new-slack-logo-2019.jpg",
-    "title": "Slack",
-    "companyName": "Slack Technologies",
-    "id": 6,
-    "description": "Team communication and collaboration software with channels, messaging, and file sharing.",
-    "size": 250,
-    "reviews": 350000,
+    "image": "https://cdn.computerhoy.com/sites/navi.axelspringer.es/public/media/image/2019/07/mozilla-firefox-68.jpg",
+    "title": "Mozilla Firefox (Desktop)",
+    "companyName": "Mozilla",
+    "id": 17,
+    "description": "Mozilla Firefox is an open-source web browser designed for privacy, security, and speed. It blocks trackers, third-party cookies, and ads to protect user data. Firefox offers features like private browsing, customizable themes, extensions, and synchronization of bookmarks, passwords, and history across devices. It includes advanced developer tools for debugging and testing web applications. Frequent updates maintain strong performance and protection against vulnerabilities. Firefox’s focus on user control, privacy, and open standards makes it ideal for both casual users and developers who need a reliable, fast, and secure browsing experience across desktop and mobile platforms.",
+    "size": "160 MB",
+    "reviews": "290K",
     "ratingAvg": 4.5,
-    "downloads": "500M",
-    "ratings": [
-      { "name": "1 star", "count": 10000 },
-      { "name": "2 star", "count": 15000 },
-      { "name": "3 star", "count": 50000 },
-      { "name": "4 star", "count": 100000 },
-      { "name": "5 star", "count": 175000 }
-    ]
-  },
-  {
-    "image": "https://th.bing.com/th?id=OIF.MPV29mxx%2fEI%2fArKc%2ftYWPg&cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
-    "title": "Notepad++",
-    "companyName": "Don Ho",
-    "id": 7,
-    "description": "Free source code editor and text editor with syntax highlighting for programming and coding tasks.",
-    "size": 50,
-    "reviews": 200000,
-    "ratingAvg": 4.8,
-    "downloads": "100M",
-    "ratings": [
-      { "name": "1 star", "count": 5000 },
-      { "name": "2 star", "count": 10000 },
-      { "name": "3 star", "count": 20000 },
-      { "name": "4 star", "count": 40000 },
-      { "name": "5 star", "count": 125000 }
-    ]
-  },
-  {
-    "image": "https://th.bing.com/th/id/R.92450803eb9e6eb73e2c353485b65d06?rik=k7pFByzp2IUlUw&pid=ImgRaw&r=0",
-    "title": "Adobe Acrobat Reader",
-    "companyName": "Adobe",
-    "id": 8,
-    "description": "Application to view, print, and annotate PDF documents. Also supports filling forms and signing PDFs digitally.",
-    "size": 180,
-    "reviews": 400000,
-    "ratingAvg": 4.7,
-    "downloads": "500M",
+    "downloads": "220M", "downloadsnum": 220000000,
     "ratings": [
       { "name": "1 star", "count": 8000 },
-      { "name": "2 star", "count": 12000 },
-      { "name": "3 star", "count": 50000 },
-      { "name": "4 star", "count": 120000 },
-      { "name": "5 star", "count": 218000 }
+      { "name": "2 star", "count": 13000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 80000 },
+      { "name": "5 star", "count": 167000 }
+    ]
+  },
+  {
+  "image": "https://tse4.mm.bing.net/th/id/OIP.wDrGygU4WDK9CpssMpJaswHaHa?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+  "title": "GitHub Desktop",
+  "companyName": "GitHub",
+  "id": 27,
+  "description": "GitHub Desktop is a user-friendly application that simplifies working with Git and GitHub repositories. It allows developers to clone repositories, make commits, create branches, and manage pull requests through an intuitive graphical interface. With built-in Git features, users can easily track code changes, resolve merge conflicts, and sync local work with online repositories. It’s perfect for beginners learning version control and professionals who prefer a visual workflow. GitHub Desktop integrates seamlessly with GitHub, helping teams collaborate efficiently while keeping their projects organized and version-controlled without needing command-line expertise.",
+  "size": "250 MB",
+  "reviews": "180K",
+  "ratingAvg": 4.7,
+  "downloads": "300M", "downloadsnum": 300000000,
+  "ratings": [
+    { "name": "1 star", "count": 5000 },
+    { "name": "2 star", "count": 9000 },
+    { "name": "3 star", "count": 20000 },
+    { "name": "4 star", "count": 50000 },
+    { "name": "5 star", "count": 96000 }
+  ]
+},
+  {
+    "image": "https://www.fileeagle.com/data/2015/08/7-Zip.png",
+    "title": "7-Zip",
+    "companyName": "Igor Pavlov",
+    "id": 19,
+    "description": "7-Zip is a free, open-source file archiver that provides high compression ratios for formats such as ZIP, 7z, TAR, and more. It integrates into the Windows context menu for easy file compression and extraction. 7-Zip supports strong AES-256 encryption, multi-volume archives, and self-extracting files. Its small size, fast performance, and compatibility make it ideal for both casual users and IT professionals who need reliable file management. The software is lightweight and requires minimal system resources while offering powerful compression capabilities. Frequent updates maintain stability and add support for new formats and features.",
+    "size": "20 MB",
+    "reviews": "85K",
+    "ratingAvg": 4.2,
+    "downloads": "200M", "downloadsnum": 200000000,
+    "ratings": [
+      { "name": "1 star", "count": 4000 },
+      { "name": "2 star", "count": 6000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 37000 }
+    ]
+  },
+  {
+    "image": "https://tse2.mm.bing.net/th/id/OIP.Ixn-US8g_znUT0h0P1v2-gHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "title": "VLC Media Player",
+    "companyName": "VideoLAN",
+    "id": 20,
+    "description": "VLC Media Player is a free, open-source media player that plays almost any audio or video format without the need for additional codecs. It supports streaming, DVDs, CDs, and network protocols. VLC provides features like subtitles, video filters, audio equalizer, and media conversion tools. It is lightweight, cross-platform, and highly customizable with skins and extensions. VLC’s reliability, broad format support, and advanced playback options make it ideal for casual users and professionals. It can also stream content over networks and transcode multimedia files. VLC Media Player ensures high-quality playback and smooth media handling across devices.",
+    "size": "40 MB",
+    "reviews": "200K",
+    "ratingAvg": 4.7,
+    "downloads": "40M", "downloadsnum": 40000000,
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 8000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 60000 },
+      { "name": "5 star", "count": 90000 }
     ]
   }
 ]

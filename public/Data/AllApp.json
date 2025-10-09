@@ -8,7 +8,7 @@
     "size": "2.0 GB",
     "reviews": "400K",
     "ratingAvg": 4.6,
-    "downloads": "500M",
+    "downloads": "500M", "downloadsnum": 500000000,
     "ratings": [
       { "name": "1 star", "count": 15000 },
       { "name": "2 star", "count": 20000 },
@@ -26,7 +26,8 @@
     "size": "200 MB",
     "reviews": "450K",
     "ratingAvg": 4.8,
-    "downloads": "250M",
+    "downloads": "500M",
+    "downloadsnum": 500000000,
     "ratings": [
       { "name": "1 star", "count": 10000 },
       { "name": "2 star", "count": 15000 },
@@ -44,7 +45,8 @@
     "size": "1.8 GB",
     "reviews": "220K",
     "ratingAvg": 4.5,
-    "downloads": "150M",
+     "downloads": "150M", 
+     "downloadsnum": 150000000,
     "ratings": [
       { "name": "1 star", "count": 8000 },
       { "name": "2 star", "count": 12000 },
@@ -62,7 +64,7 @@
     "size": "350 MB",
     "reviews": "320K",
     "ratingAvg": 4.6,
-    "downloads": "800M",
+    "downloads": "800M", "downloadsnum": 800000000,
     "ratings": [
       { "name": "1 star", "count": 15000 },
       { "name": "2 star", "count": 25000 },
@@ -80,7 +82,7 @@
     "size": "150 MB",
     "reviews": "300K",
     "ratingAvg": 4.7,
-    "downloads": "200M",
+    "downloads": "200M", "downloadsnum": 200000000,
     "ratings": [
       { "name": "1 star", "count": 5000 },
       { "name": "2 star", "count": 9000 },
@@ -98,7 +100,7 @@
     "size": "200 MB",
     "reviews": "180K",
     "ratingAvg": 4.4,
-    "downloads": "100M",
+    "downloads": "120M", "downloadsnum": 120000000 ,
     "ratings": [
       { "name": "1 star", "count": 7000 },
       { "name": "2 star", "count": 11000 },
@@ -116,7 +118,7 @@
     "size": "120 MB",
     "reviews": "150K",
     "ratingAvg": 4.6,
-    "downloads": "200M",
+    "downloads": "220M", "downloadsnum": 220000000,
     "ratings": [
       { "name": "1 star", "count": 5000 },
       { "name": "2 star", "count": 9000 },
@@ -134,7 +136,7 @@
     "size": "180 MB",
     "reviews": "275K",
     "ratingAvg": 4.5,
-    "downloads": "150M",
+    "downloads": "90M", "downloadsnum": 90000000,
     "ratings": [
       { "name": "1 star", "count": 10000 },
       { "name": "2 star", "count": 15000 },
@@ -152,7 +154,7 @@
     "size": "150 MB",
     "reviews": "500K",
     "ratingAvg": 4.7,
-    "downloads": "1B",
+    "downloads": "150M", "downloadsnum": 150000000,
     "ratings": [
       { "name": "1 star", "count": 20000 },
       { "name": "2 star", "count": 35000 },
@@ -170,7 +172,7 @@
     "size": "160 MB",
     "reviews": "290K",
     "ratingAvg": 4.4,
-    "downloads": "400M",
+    "downloads": "60M", "downloadsnum": 60000000,
     "ratings": [
       { "name": "1 star", "count": 8000 },
       { "name": "2 star", "count": 13000 },
@@ -188,7 +190,7 @@
     "size": "85 MB",
     "reviews": "100K",
     "ratingAvg": 4.6,
-    "downloads": "100M",
+    "downloads": "350M", "downloadsnum": 350000000,
     "ratings": [
       { "name": "1 star", "count": 3000 },
       { "name": "2 star", "count": 5000 },
@@ -206,7 +208,7 @@
     "size": "400 MB",
     "reviews": "500K",
     "ratingAvg": 4.7,
-    "downloads": "1B",
+    "downloads": "250M", "downloadsnum": 250000000,
     "ratings": [
       { "name": "1 star", "count": 10000 },
       { "name": "2 star", "count": 15000 },
@@ -224,7 +226,7 @@
     "size": "200 MB",
     "reviews": "1M",
     "ratingAvg": 4.8,
-    "downloads": "3B",
+    "downloads": "500M", "downloadsnum": 500000000,
     "ratings": [
       { "name": "1 star", "count": 20000 },
       { "name": "2 star", "count": 25000 },
@@ -242,7 +244,7 @@
     "size": "350 MB",
     "reviews": "450K",
     "ratingAvg": 4.7,
-    "downloads": "1B",
+    "downloads": "40M", "downloadsnum": 40000000,
     "ratings": [
       { "name": "1 star", "count": 10000 },
       { "name": "2 star", "count": 15000 },
@@ -260,7 +262,7 @@
     "size": "150 MB",
     "reviews": "600K",
     "ratingAvg": 4.6,
-    "downloads": "1B",
+    "downloads": "300M", "downloadsnum": 300000000,
     "ratings": [
       { "name": "1 star", "count": 20000 },
       { "name": "2 star", "count": 25000 },
@@ -278,7 +280,7 @@
     "size": "160 MB",
     "reviews": "290K",
     "ratingAvg": 4.5,
-    "downloads": "400M",
+    "downloads": "220M", "downloadsnum": 220000000,
     "ratings": [
       { "name": "1 star", "count": 8000 },
       { "name": "2 star", "count": 13000 },
@@ -296,7 +298,7 @@
   "size": "250 MB",
   "reviews": "180K",
   "ratingAvg": 4.7,
-  "downloads": "100M",
+  "downloads": "300M", "downloadsnum": 300000000,
   "ratings": [
     { "name": "1 star", "count": 5000 },
     { "name": "2 star", "count": 9000 },
@@ -314,7 +316,7 @@
     "size": "20 MB",
     "reviews": "85K",
     "ratingAvg": 4.2,
-    "downloads": "80M",
+    "downloads": "200M", "downloadsnum": 200000000,
     "ratings": [
       { "name": "1 star", "count": 4000 },
       { "name": "2 star", "count": 6000 },
@@ -332,7 +334,7 @@
     "size": "40 MB",
     "reviews": "200K",
     "ratingAvg": 4.7,
-    "downloads": "150M",
+    "downloads": "40M", "downloadsnum": 40000000,
     "ratings": [
       { "name": "1 star", "count": 5000 },
       { "name": "2 star", "count": 8000 },
@@ -350,7 +352,7 @@
     "size": "500 MB",
     "reviews": "120K",
     "ratingAvg": 4.4,
-    "downloads": "70M",
+    "downloads": "80M", "downloadsnum": 80000000,
     "ratings": [
       { "name": "1 star", "count": 4000 },
       { "name": "2 star", "count": 7000 },
@@ -368,7 +370,7 @@
     "size": "300 MB",
     "reviews": "175K",
     "ratingAvg": 4.5,
-    "downloads": "90M",
+    "downloads": "400M", "downloadsnum": 400000000,
     "ratings": [
       { "name": "1 star", "count": 6000 },
       { "name": "2 star", "count": 10000 },
@@ -386,7 +388,7 @@
   "size": "180 MB",
   "reviews": "230K",
   "ratingAvg": 4.6,
-  "downloads": "120M",
+  "downloads": "450M", "downloadsnum": 450000000,
   "ratings": [
     { "name": "1 star", "count": 8000 },
     { "name": "2 star", "count": 15000 },
@@ -404,7 +406,7 @@
     "size": "2 GB",
     "reviews": "90K",
     "ratingAvg": 4.6,
-    "downloads": "50M",
+    "downloads": "60M", "downloadsnum": 60000000,
     "ratings": [
       { "name": "1 star", "count": 3000 },
       { "name": "2 star", "count": 5000 },
@@ -422,7 +424,7 @@
     "size": "2.5 GB",
     "reviews": "140K",
     "ratingAvg": 4.5,
-    "downloads": "60M",
+    "downloads": "150M", "downloadsnum": 150000000,
     "ratings": [
       { "name": "1 star", "count": 5000 },
       { "name": "2 star", "count": 8000 },
@@ -440,7 +442,7 @@
     "size": "100 MB",
     "reviews": "80K",
     "ratingAvg": 4.3,
-    "downloads": "40M",
+    "downloads": "350M", "downloadsnum": 350000000,
     "ratings": [
       { "name": "1 star", "count": 4000 },
       { "name": "2 star", "count": 6000 },

@@ -1,16 +1,23 @@
-# React + Vite
+App Link : 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+App Name : App Store 2.0
 
-Currently, two official plugins are available:
+Description : 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+App Store 2.0 is a modern web application built with React that replicates the core functionality and design flow of a digital app marketplace. Users can browse trending applications, search for specific apps, view detailed app information, and manage their installed apps — all within an intuitive and responsive UI.
 
-## React Compiler
+The project includes complete data handling, route-based navigation, error management, and interactive features like sorting, searching, and localStorage-based installation tracking. It provides a smooth user experience with loading animations and dynamic route transitions for a professional, app-store-like feel.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Technologies Used :
 
-## Expanding the ESLint configuration
+=> React.js
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=> React Router DOM
+
+=> Tailwind CSS
+
+=> Recharts
+
+=> JavaScript
+
+=> CSS

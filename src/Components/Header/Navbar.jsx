@@ -46,7 +46,7 @@ const Navbar = () => {
         </div>
         <div className="navbar-end">
           <a href="https://github.com/Abdullah881485"
-            className="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl flex items-center justify-center text-white bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)]"
+            className="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-lg flex items-center justify-center text-white bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)]"
           >
             <i className="fa-brands fa-github"></i> Contribute
           </a>
